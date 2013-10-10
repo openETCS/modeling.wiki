@@ -1,5 +1,12 @@
 Agenda: ## Weekly Activities (week 41 -  11.10., 2013)
 
+##Agenda Weekly WP 3 11.10.2013:
+
+1st - Ressource allocation/splitting of the package wp 3 and wp7
+      (numbers are not consistent with ITEA and there is still no splitting)
+
+Agenda: ## Weekly Activities (week 41 -  11.10., 2013)
+
 ##MoM Weekly Telco SSRS 11.10.2013:
 
 1st - update of reports of the last SSRS SysML activities - concept of the SW architecture, development  
