@@ -1,4 +1,15 @@
-## Weekly Activities (week 39 - September 27., 2013)
+Agenda: ## Weekly Activities (week 41 -  11.10., 2013)
+
+##MoM Weekly Telco SSRS 11.10.2013:
+
+1st - update of reports of the last SSRS SysML activities - concept of the SW architecture, development  
+      principles
+2nd - confirmation and splitting of the resources from the result of the doodle query
+      https://github.com/openETCS/SSRS/issues/65
+3rd - Please review results of SSRS ProR
+      https://github.com/openETCS/SSRS/blob/master/Requirements_Modeling/requirements_modelling_pror.pdf
+
+Agenda:## Weekly Activities (week 39 - September 27., 2013)
 
 ##MoM Weekly Telco SSRS 27.09.2013:
 
@@ -15,4 +26,3 @@ Meeting minutes:
 - Marc Behrens / DLR: DLR wants to exchange the most possible information with WP3, to build in parallel a test specification, and compare it with WP3 models.
 - Uwe Steinke / Siemens: Uwe shall pick a subfunction, and organize its modelling. Different modelling teams should model the same functions, and coordinate their results.
 - Marielle Petit-Doche / Systerel: As Alstom and Fraunhofer are not there, it is hard to do any work. Marielle thinks we should wait until PCC decision about the WP3 leader.
-- Baseliyos Jacob / DBahn: shall prepare agenda for WP3 kickoff in Braunschweig
