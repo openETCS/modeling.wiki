@@ -22,7 +22,7 @@ Worksplit according to SRS:
 **F*: Check Message consistency (Balise& Radio) ** | | Bernd Hekele
 **F*: Internal Data Representation ** | | Jan Welvaarts
 **F*: Building Location Based Data ** | | Jan Welvaarts
-**F*: Train Positioning ** | | handled 
+**F*: Train Positioning ** | | handled at the upcoming session in Brunswick 
 **F*: Refining Alstom design document ** |  | Vincent Nuhaan
 **F*: | consistency of document | Marc Behrens
 
