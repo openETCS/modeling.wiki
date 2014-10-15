@@ -10,21 +10,53 @@
        - coming from
        - used form
      - 3rd level in detail      - SysML or Scade
-
+   + SysML representation needs to be updated
 
 Worksplit according to SRS: 
 
  **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement 
 ---------: | ----------------------: | --------------------
-**F*: Filtering:**| 4.8.4 & 4.8.7 |   Baseliyos Jacob
-**F*: Train Supervision**|  |   Jakob Gärtner 
-**F*: Link of Architecture In-/Output to API** |  | Bernd Hekele
-**F*: Check Message consistency (Balise& Radio)** | | Bernd Hekele
-**F*: Internal Data Representation** | | Jan Welvaarts
-**F*: Building Location Based Data** | | Jan Welvaarts
-**F*: Train Positioning** | | handled at the upcoming session in Brunswick 
+**F1: Exchange input**| |
+**F2: Elaboration track messages**| |
+
+**F21: Receive Eurobalise Messages|_§ 3.4, § 3.6, § 3.16, § 3.17, § 4.8_| Bernd Hekele
+**NEW F211: Check Message consistency Euroradio | | 
+**F22: Receive Euroradio Messages**|_§ 3.4, § 3.6, § 3.16, § 4.8_| Bernd Hekele
+**NEW F221: Check Message consistency Eurobalise | | 
+**F23: Manage Eurobalise Messages**|_§ 3.4, § 3.6, § 3.16_|
+**F24: Manage Cnx and Dncx Euroradio**|_§ 3.5, § 3.15.1, § 5.15_|
+**F25: Send Euroradio Messages**|_§ 3.4, § 3.16_|
+**F3 Train Location**|_§ 3.6.4, § 3.6.5, 3.6.6_|
+**F4 Train Supervising in ERTMS Modus**| |
+**F41: Manage Level ERTMS/ETCS**|_§ 5.1, § 3.6.5_ |
+**F42: Manage Modus ERTMS/ETCS**|_§ 4, § 3.6.5, § 3.15.4, § 5.5, § 5.6, § 5.7, § 5.9, § 5.11, § 5.13_ |
+**F43: Train Speed supervision**|_§ 3.7, § 3.8, § 3.10, § 3.11, § 3.12, § 3.13, § 5.7, § 5.8, § 5.9, *, Braking Curves_ | Jakob Gärtner
+**F44: Train Movement supervision**|_§ 3.14_| Jakob Gärtner
+**F45: Train position supervision**|_§ 3.6.5, 4.4.8, § 4.4.11_| Jakob Gärtner
+**F46: Data storage**|_(§ 4.3), § 3.18_|
+**F47: Dialog with the driver**|_§ 5.4, § 3.12.3_ |
+**F48: Manage brake control**|_§ 3.14.1_|
+**F49: Manage Train Control**|_§ 3.12.1, FFFIS TIU_|
+**F5 Exchange output**| |
+**NEW F*: Internal Data Representation** | | Jan Welvaarts
+**NEW F*: Building Location Based Data** | | Jan Welvaarts
+---------: | ----------------------: | --------------------
 **F*: Refining Alstom design document** |  | Vincent Nuhaan
+**F*: Link of Architecture In-/Output to API** |  | Bernd Hekele
+**F*:** | update SysML representation based on the changes | SQS requested
 **F*:** | consistency of document | Marc Behrens
+**F*: Train Positioning** | | Feedback to architecture coming from upcoming verification closing session in Brunswick 
+
+
+All paragraphs written in _italics_ are still to be evaluated for
+ - relevance
+ - covering
+Once the paragraphs are evaluated, the italics are replaced by normal font
+
+**F*: Filtering:**| 4.8.4 & 4.8.7 |   Baseliyos Jacob
+
+
+
 
 
 F* - new functional Block
