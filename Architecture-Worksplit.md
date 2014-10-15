@@ -12,11 +12,11 @@
      - 3rd level in detail      - SysML or Scade
    + SysML representation needs to be updated
 
-Worksplit according to SRS: 
+Worksplit according to SRS (§): 
 
  **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement 
 ---------: | ----------------------: | --------------------
-**F1: Exchange input**| |
+**F1: Exchange input**| API, Bitwalker, §7, §8, ...| Bernd Hekele
 **F2: Elaboration track messages**| |
 **F21: Receive Eurobalise Messages**|_§ 3.4, § 3.6, § 3.16, § 3.17, § 4.8_| Bernd Hekele
 **NEW F21*: Filtering:**| _§4.8.4 & §4.8.7_ |   Baseliyos Jacob
@@ -37,7 +37,7 @@ Worksplit according to SRS:
 **F47: Dialog with the driver**|_§ 5.4, § 3.12.3_ |
 **F48: Manage brake control**|_§ 3.14.1_|
 **F49: Manage Train Control**|_§ 3.12.1, FFFIS TIU_|
-**F5 Exchange output**| |
+**F5 Exchange output**| | Bernd Hekele
 **NEW F*: Internal Data Representation** | | Jan Welvaarts
 **NEW F*: Building Location Based Data** | | Jan Welvaarts
  | other tasks: |
