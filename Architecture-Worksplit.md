@@ -18,11 +18,10 @@ Worksplit according to SRS:
 ---------: | ----------------------: | --------------------
 **F1: Exchange input**| |
 **F2: Elaboration track messages**| |
-
-**F21: Receive Eurobalise Messages|_§ 3.4, § 3.6, § 3.16, § 3.17, § 4.8_| Bernd Hekele
-**NEW F211: Check Message consistency Euroradio | | 
+**F21: Receive Eurobalise Messages**|_§ 3.4, § 3.6, § 3.16, § 3.17, § 4.8_| Bernd Hekele
+**NEW F211: Check Message consistency Euroradio** | | 
 **F22: Receive Euroradio Messages**|_§ 3.4, § 3.6, § 3.16, § 4.8_| Bernd Hekele
-**NEW F221: Check Message consistency Eurobalise | | 
+**NEW F221: Check Message consistency Eurobalise** | | 
 **F23: Manage Eurobalise Messages**|_§ 3.4, § 3.6, § 3.16_|
 **F24: Manage Cnx and Dncx Euroradio**|_§ 3.5, § 3.15.1, § 5.15_|
 **F25: Send Euroradio Messages**|_§ 3.4, § 3.16_|
@@ -40,7 +39,7 @@ Worksplit according to SRS:
 **F5 Exchange output**| |
 **NEW F*: Internal Data Representation** | | Jan Welvaarts
 **NEW F*: Building Location Based Data** | | Jan Welvaarts
----------: | ----------------------: | --------------------
+ | other tasks: |
 **F*: Refining Alstom design document** |  | Vincent Nuhaan
 **F*: Link of Architecture In-/Output to API** |  | Bernd Hekele
 **F*:** | update SysML representation based on the changes | SQS requested
