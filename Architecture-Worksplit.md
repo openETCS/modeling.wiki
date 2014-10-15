@@ -19,6 +19,7 @@ Worksplit according to SRS:
 **F1: Exchange input**| |
 **F2: Elaboration track messages**| |
 **F21: Receive Eurobalise Messages**|_§ 3.4, § 3.6, § 3.16, § 3.17, § 4.8_| Bernd Hekele
+**NEW F21*: Filtering:**| _§4.8.4 & §4.8.7_ |   Baseliyos Jacob
 **NEW F211: Check Message consistency Euroradio** | | 
 **F22: Receive Euroradio Messages**|_§ 3.4, § 3.6, § 3.16, § 4.8_| Bernd Hekele
 **NEW F221: Check Message consistency Eurobalise** | | 
@@ -52,7 +53,6 @@ All paragraphs written in _italics_ are still to be evaluated for
  - covering
 Once the paragraphs are evaluated, the italics are replaced by normal font
 
-**F*: Filtering:**| 4.8.4 & 4.8.7 |   Baseliyos Jacob
 
 
 
