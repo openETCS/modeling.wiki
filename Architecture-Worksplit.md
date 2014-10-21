@@ -28,8 +28,8 @@ Worksplit according to SRS (§):
 **F25: Send Euroradio Messages**|_§ 3.4, § 3.16_|
 **F3 Train Location**|_§ 3.6.4, § 3.6.5, 3.6.6_|
 **F4 Train Supervising in ERTMS Modus**| |
-**F41: Manage Level ERTMS/ETCS**|_§ 5.1, § 3.6.5_ |
-**F42: Manage Modus ERTMS/ETCS**|_§ 4, § 3.6.5, § 3.15.4, § 5.5, § 5.6, § 5.7, § 5.9, § 5.11, § 5.13_ |
+**F41: Manage Level ERTMS/ETCS**|_§ 5.1, § 3.6.5_ | Marielle Petit-Doche
+**F42: Manage Modus ERTMS/ETCS**|_§ 4, § 3.6.5, § 3.15.4, § 5.5, § 5.6, § 5.7, § 5.9, § 5.11, § 5.13_ | Marielle Petit-Doche
 **F43: Train Speed supervision**|_§ 3.7, § 3.8, § 3.10, § 3.11, § 3.12, § 3.13, § 5.7, § 5.8, § 5.9, *, Braking Curves_ | Jakob Gärtner
 **F44: Train Movement supervision**|_§ 3.14_| Jakob Gärtner
 **F45: Train position supervision**|_§ 3.6.5, 4.4.8, § 4.4.11_| Jakob Gärtner
