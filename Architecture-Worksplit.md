@@ -45,8 +45,10 @@ Worksplit according to SRS (§):
 **F*: Refining Alstom design document** |  | Vincent Nuhaan
 **F*: Link of Architecture In-/Output to API** |  | Bernd Hekele
 **F*:** | update SysML representation based on the changes | SQS requested
+**F*:** | change numbering of functional blocks to [Semantic Versioning](http://semver.org/) | Baseliyos Jacob
 **F*:** | consistency of document | Marc Behrens
 **F*: Train Positioning** | | Feedback to architecture coming from upcoming verification closing session in Brunswick 
+
 
 
 All paragraphs written in _italics_ are still to be evaluated for
