@@ -10,3 +10,7 @@ Input Documents
 **List of functions v2 **|NS | https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/InputDocuments
 **structure for 2015 demonstrator **|NS | https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/InputDocuments
 **OpenETCS_DNOT_0001_va**|Alstom | https://github.com/openETCS/SRS-Analysis/tree/master/InputDocuments/Alstom-TRB-Model
+**ETCS OBU FunctionalStructure **|Siemens | https://github.com/openETCS/SRS-Analysis/tree/master/InputDocuments/Siemens-FunctionalStructure
+**SRS System Analysis/Working Repository Group 1 **|Group 1| https://github.com/openETCS/SRS-Analysis/tree/master/System%20Analysis/WorkingRepository
+**SRS System Analysis/Working Repository Group 2**|Group 2 | https://github.com/openETCS/SRS-Analysis/tree/master/InputDocuments/Alstom-TRB-Model
+**SRS System Analysis/Working Repository Group 3**|Group 3/MA Management | https://github.com/openETCS/SRS-Analysis/tree/master/System%20Analysis/WorkingRepository
