@@ -30,5 +30,6 @@ Input Documents
 **Further Useful documents**|DB| https://github.com/openETCS/SSRS/wiki/SSRS-Documents
 **Iteration 1 Document**|DB/Siemens/NS| https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/FirstIteration
 **Iteration 2 Document **|DB/Siemens/NS| https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/SecondIteration
-**Iteration 3 Document **|DB/Siemens/NS| 
+**Iteration 3 Document **|DB/Siemens/NS| https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/ThirdIteration
 **SysML initial Model **|DB/Siemens/Systerel| https://github.com/openETCS/modeling/tree/master/model/sysml
+**ETCS information and functions **|NS| https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/InputDocuments
