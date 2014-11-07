@@ -7,6 +7,27 @@ Group 2: 09:30 - 10:00
 Group 3: 10:00 - 10:30
 Group 4: 10:30 - 11:00
 
+Group Member:
+
+Group 1:
+Fausto Cochetti, Alstom
+Christian Giraud, Alstom
+Veronique Gontier, All4Tech
+Benjamin Beichler, University of Rostock
+
+Group 2:
+DB Group
+Alexander Stante, Fraunhofer
+
+Group 3:
+Systerel Team
+
+Group 4:
+Vincent Nuhaan, NS
+Jan Welvaarts, NS
+Uwe Steinke, Siemens
+Christian Stahl, TWT
+
 1.  Nehmen Sie an meinem Meeting teil.
 https://global.gotomeeting.com/join/414511925
 
