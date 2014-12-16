@@ -1,4 +1,4 @@
-[] Receive MSG and Check Consistency
+__[] Receive MSG and Check Consistency
 Domain Analyser:
 Designer: 
 [] Coordinate System and Train Position
