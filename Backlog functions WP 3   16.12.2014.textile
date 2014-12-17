@@ -1,6 +1,6 @@
 [4] Receive MSG and Check Consistency
 Domain Analyser: Bernd Hekele, Jan Welvaarts
-Scade Designer: Bernd Hekele
+Scade Designer: Bernd Hekele, Farhangi Peyman
 
 [3] Coordinate System and Train Position
 Domain Analyser: Uwe Steinke, Jan Welvaarts
@@ -8,7 +8,7 @@ Scade  Designer: Uwe Steinke
 
 [5] Data Filter/Select usable information
 Domain Analyser: Alexander Stante, Baseliyos Jacob
-Scade  Designer: Alexander Stante
+Scade  Designer: Peter Mahlmann
 
 [7] Build Data Structures Location Based
 Domain Analyser: Jan Welvaarts
@@ -18,29 +18,29 @@ Scade Designer: Jakob Gärtner
 Domain Analyser: Jan Welvaarts
 Scade Designer: Jakob Gärtner
 
-[2] Speed Supervision
+[2] Speed Supervision 
 Domain Analyser: Christian Giraud
 Scade Designer: Benjamin Beichler
 
 [15] Movement Supervision
-Domain Analyser: 
-Scade Designer: 
+Domain Analyser: Not critical at the moment
+Scade Designer: Not critical at the moment
 
 [14] Supervision SR/SH area
-Domain Analyser:
-Scade Designer: 
+Domain Analyser: Not critical at the moment
+Scade Designer: Not critical at the moment
 
 [2] Procedure and DMI Management
-Domain Analyser:
-Scade Designer: 
+Domain Analyser: Baseliyos Jacob
+Scade Designer: Valerio D´Angelo
 
 [6] Braking Curves and Brake Management
 Domain Analyser: Christian Giraud
 Scade Designer: Benjamin Beichler
 
 [13] TIU Management
-Domain Analyser:
-Scade Designer: 
+Domain Analyser: Bernd Hekele
+Scade Designer: Bernd Hekele
 
 [9] Mode/Level Management
 Domain Analyser: Marielle
@@ -48,7 +48,7 @@ Scade Designer: Marielle
 
 [10] RBC Communication - Send Radio Messages
 Domain Analyser: Baseliyos Jacob
-Scade Designer: Uwe Steinke
+Scade Designer: Uwe Steinke/Christian Stahl
 
 [11] Manage Communication Session 
 Domain Analyser: Baseliyos Jacob
