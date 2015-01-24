@@ -14,9 +14,9 @@
 
 Worksplit according to SRS (§): 
 
- **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement
+ **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group
 ---------: | ----------------------: | --------------------
-**F1: Exchange input**| API, Bitwalker, §7, §8, ...| Bernd Hekele
+**F1: Exchange input**| API, Bitwalker, §7, §8, ...| Bernd Hekele | Group 1
 **F2: Elaboration track messages**| |
 **F21: Receive Eurobalise Messages**|_§ 3.4, § 3.6, § 3.16, § 3.17, § 4.8_| Bernd Hekele
 **NEW F21*: Filtering:**| _§4.8.4 & §4.8.7_ |   Baseliyos Jacob
