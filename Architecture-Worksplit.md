@@ -21,11 +21,9 @@ Worksplit according to SRS (§):
 **Scade Integration** |__| Jakob Gärtner | 2
 **Product Owner, Scenarios, User Stories** |__| Baseliyos Jacob | 2
 **F1: Filter Information from ERTMS Trackside**| | High Level Function
-**F1x: Build_bg_nessage_and_use_bg_as_
-location_reference**|__| Bernd Hekele | 2
+**F1x: Build_bg_nessage_and_use_bg_as_location_reference**|__| Bernd Hekele | 2
 **F1x: Check_bg_consistency**|__| Bernd Hekele | 2
-**F1x: Determine_bg_encounting_data_and_
-use_bg_as_reference**|__| Uwe Steinke | 4
+**F1x: Determine_bg_encounting_data_and_use_bg_as_reference**|__| Uwe Steinke | 4
 **F1x: Check_radio_data_consistency**|__| Bernd Hekele | 2
 **F1x: Select_usable_information**|__| Bernd Hekele | 2
 **F1x: Perform Eurobalise Decoding**|__| Uwe Steinke, Bernd Hekele | 4,2
@@ -43,8 +41,7 @@ use_bg_as_reference**|__| Uwe Steinke | 4
 **F2x: compute_mode **|__| Marielle Petit Doche | 3
 **F2x: compute_level **|__| Marielle Petit Doche | 3
 **F2x: Manage_procedures **|__| Baseliyos Jacob, Jakob Gärtner | 2
-**F2x: Display_text_messages_coming_
-from_trackside**|__| Valerio D´Angelo, Baseliyos Jacob | 2
+**F2x: Display_text_messages_coming_from_trackside**|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: Display_geographical_position **|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: End_mission**|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: Manage_national_values**|__| Jakob Gärtner, Baseliyos Jacob | 2
@@ -53,10 +50,10 @@ from_trackside**|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F4: Manage_radio_session**|__| High Level Function
 **F4x: Management of Radio Session Communication**|__| Uwe Steinke| 4
 **F6: Perform_train_interface_and DMI_interface**|__| High Level Function
-**F6x: Read_train_inputs_and_command_
-train and DMI_outputs**|__| Bernd Hekele | 2
+**F6x: Read_train_inputs_and_command_train and DMI_outputs**|__| Bernd Hekele | 2
 **F6x: Filter_train_and_DMI_inputs**|__| Bernd Hekele | 2
 **F6x: Provide_driver_interface**|__| Valerio D´Angelo | 2
+
 
 
 
