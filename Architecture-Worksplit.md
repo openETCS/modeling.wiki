@@ -15,7 +15,7 @@
 Worksplit according to SRS (§): 
 
  **Number: Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group 
-|:-------|:----------------:|:---------:|:----:|
+|:-------:|:----------------:|:---------:|:----:|
 ADD Document|| Bernd Hekele, Baseliyos Jacob | 
 API and Runtime System| API, Bitwalker, §7, §8, ...| Bernd Hekele | 2
 Data Dictionary| API | Peyman Farhangi, Bernd Hekele | 2
@@ -54,5 +54,3 @@ F6: Perform_train_interface_and DMI_interface|__| High Level Function
 F6x: Read_train_inputs_and_command_train and DMI_outputs|__| Bernd Hekele | 2
 F6x: Filter_train_and_DMI_inputs|__| Bernd Hekele | 2
 F6x: Provide_driver_interface|__| Valerio D´Angelo | 2
-
-
