@@ -14,8 +14,8 @@
 
 Worksplit according to SRS (§): 
 
- **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group 
-|-------|:----------------:|:--------------------:|:----:|
+ **Number: Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group 
+|:-------:|:----------------:|:---------:|:----:|
 **API and Runtime System**| API, Bitwalker, §7, §8, ...| Bernd Hekele | 2
 **Data Dictionary** | API | Peyman Farhangi, Bernd Hekele | 2
 **Scade Integration** |__| Jakob Gärtner | 2
@@ -42,7 +42,7 @@ Worksplit according to SRS (§):
 **F2x: compute_level**|__| Marielle Petit Doche | 3
 **F2x: Manage_procedures**|__| Baseliyos Jacob, Jakob Gärtner | 2
 **F2x: Display_text_messages_coming_from_trackside**|__| Valerio D´Angelo, Baseliyos Jacob | 2
-**F2x: Display_geographical_position **|__| Valerio D´Angelo, Baseliyos Jacob | 2
+**F2x: Display_geographical_position**|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: End_mission**|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: Manage_national_values**|__| Jakob Gärtner, Baseliyos Jacob | 2
 **F2x: store_configuration_data**|__| Jakob Gärtner, Baseliyos Jacob | 2
