@@ -15,7 +15,7 @@
 Worksplit according to SRS (§): 
 
  **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group 
-|:---------:|:----------------:|:--------------------:|:----:|
+|-------|:----------------:|:--------------------:|:----:|
 **API and Runtime System**| API, Bitwalker, §7, §8, ...| Bernd Hekele | 2
 **Data Dictionary** | API | Peyman Farhangi, Bernd Hekele | 2
 **Scade Integration** |__| Jakob Gärtner | 2
@@ -59,3 +59,17 @@ Worksplit according to SRS (§):
 **F*:** | change numbering of functional blocks to [Semantic Versioning](http://semver.org/) | Baseliyos Jacob
 **F*:** | consistency of document | Marc Behrens
 **F*: Train Positioning** | | Feedback to architecture coming from upcoming verification closing session in Brunswick 
+
+
+
+All paragraphs written in _italics_ are still to be evaluated for
+ - relevance
+ - covering
+Once the paragraphs are evaluated, the italics are replaced by normal font
+
+
+
+
+
+
+F* - new functional Block
