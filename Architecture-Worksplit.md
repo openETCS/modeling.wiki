@@ -53,23 +53,3 @@ __F6: Perform_train_interface_and DMI_interface__|__| High Level Function
 __F6x: Read_train_inputs_and_command_train and DMI_outputs__|__| Bernd Hekele | 2
 __F6x: Filter_train_and_DMI_inputs__|__| Bernd Hekele | 2
 __F6x: Provide_driver_interface__|__| Valerio D´Angelo | 2
-*F*: Refining Alstom design document** |  | Vincent Nuhaan
-**F*: Link of Architecture In-/Output to API** |  | Bernd Hekele
-**F*:** | update SysML representation based on the changes | SQS requested
-**F*:** | change numbering of functional blocks to [Semantic Versioning](http://semver.org/) | Baseliyos Jacob
-**F*:** | consistency of document | Marc Behrens
-**F*: Train Positioning** | | Feedback to architecture coming from upcoming verification closing session in Brunswick 
-
-
-
-All paragraphs written in _italics_ are still to be evaluated for
- - relevance
- - covering
-Once the paragraphs are evaluated, the italics are replaced by normal font
-
-
-
-
-
-
-F* - new functional Block
