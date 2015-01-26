@@ -15,7 +15,7 @@
 Worksplit according to SRS (§): 
 
  **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group 
----------: | ----------------------: | --------------------: | ------------------
+---------: | ----------------: | --------------------: | ------------------
 ** API and Runtime System**| API, Bitwalker, §7, §8, ...| Bernd Hekele | 2
 **Data Dictionary** | API | Peyman Farhangi, Bernd Hekele | 2
 **Scade Integration** |__| Jakob Gärtner | 2
@@ -27,7 +27,6 @@ Worksplit according to SRS (§):
 **F1x: Check_radio_data_consistency**|__| Bernd Hekele | 2
 **F1x: Select_usable_information**|__| Bernd Hekele | 2
 **F1x: Perform Eurobalise Decoding**|__| Uwe Steinke, Bernd Hekele | 4,2
-
 **F2: Provide_automatic_train_protection **|__| High Level Function 
 **F2x: Determine_train_location_information **|__| Uwe Steinke | 4
 **F2x: Manage_reception_of_MA_information **|__| Jakob Gärtner | 2
@@ -48,16 +47,13 @@ Worksplit according to SRS (§):
 **F2x: Manage_national_values **|__| Jakob Gärtner, Baseliyos Jacob | 2
 **F2x: store_configuration_data **|__| Jakob Gärtner, Baseliyos Jacob | 2
 **F2x: Manage_cold_movement_detection**|__| Jakob Gärtner, Baseliyos Jacob | 2
-**F2x: Manage_cold_movement_detection**|__| Jakob Gärtner, Baseliyos Jacob | 2
-**F2x: Manage_cold_movement_detection**|__| Jakob Gärtner, Baseliyos Jacob | 2
-**F2x: Manage_cold_movement_detection**|__| Jakob Gärtner, Baseliyos Jacob | 2
 **F4: Manage_radio_sessions **|__| High Level Function
-
 **F4x: Management of Radio Session Communication**|__| Uwe Steinke| 4
 **F6: Perform_train_interface_and DMI_interface**|__| High Level Function
 **F6x: Read_train_inputs_and_command_train and DMI_outputs**|__| Bernd Hekele | 2
 **F6x: Filter_train_and_DMI_inputs**|__| Bernd Hekele | 2
 **F6x: Provide_driver_interface **|__| Valerio D´Angelo | 2
+
 
 
 
