@@ -34,3 +34,7 @@ F2x: store_configuration_data|__| Jakob Gärtner, Baseliyos Jacob | 2
 F2x: Manage_cold_movement_detection|__| Jakob Gärtner, Baseliyos Jacob | 2
 F4: Manage_radio_session|__| High Level Function
 F4x: Management of Radio Session Communication|__| Uwe Steinke| 4
+F6: Perform_train_interface_and DMI_interface|__| High Level Function
+F6x: Read_train_inputs_and_command_train and DMI_outputs|__| Bernd Hekele | 2
+F6x: Filter_train_and_DMI_inputs|__| Bernd Hekele | 2
+F6x: Provide_driver_interface|__| Valerio D´Angelo | 2
