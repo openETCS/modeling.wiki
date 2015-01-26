@@ -26,30 +26,3 @@ __F1x: Check_bg_consistency__|__| Bernd Hekele | 2
 __F1x: Determine_bg_encounting_data_and_use_bg_as_reference__|__| Uwe Steinke | 4
 __F1x: Check_radio_data_consistency__|__| Bernd Hekele | 2
 __F1x: Select_usable_information__|__| Bernd Hekele | 2
-__F1x: Perform Eurobalise Decoding__|__| Uwe Steinke, Bernd Hekele | 4,2
-__F2: Provide_automatic_train_protection__|__| High Level Function 
-__F2x: Determine_train_location_information__|__| Uwe Steinke | 4
-__F2x: Manage_reception_of_MA_information__|__| Jakob Gärtner | 2
-__F2x: Manage_TSR__|__| Jakob Gärtner | 2
-__F2x: Manage_Speed_Supervision_Inputs__|__| Veronique Gontier | 1
-__F2x: Ensure_train_protection_in_FS_LS_OS__|__| Veronique Gontier | 1
-__F2x: Manage_MA__|__| Jakob Gärtner | 2
-__F2x: Determine_MRSP_for_FS_OS__|__| Veronique Gontier | 1
-__F2x: Perform_FS_OS_supervision_and_related_actions__|__| Veronique Gontier| 1
-__F2x: Manage_emergency_stop_messages__|__| Veronique Gontier | 1
-__F2x: Manage_MA_request_for_entry_into_level_2__|__| Jakob Gärtner | 2
-__F2x: compute_mode__|__| Marielle Petit Doche | 3
-__F2x: compute_level__|__| Marielle Petit Doche | 3
-__F2x: Manage_procedures__|__| Baseliyos Jacob, Jakob Gärtner | 2
-__F2x: Display_text_messages_coming_from_trackside__|__| Valerio D´Angelo, Baseliyos Jacob | 2
-__F2x: Display_geographical_position__|__| Valerio D´Angelo, Baseliyos Jacob | 2
-__F2x: End_mission__|__| Valerio D´Angelo, Baseliyos Jacob | 2
-__F2x: Manage_national_values__|__| Jakob Gärtner, Baseliyos Jacob | 2
-__F2x: store_configuration_data__|__| Jakob Gärtner, Baseliyos Jacob | 2
-__F2x: Manage_cold_movement_detection__|__| Jakob Gärtner, Baseliyos Jacob | 2
-__F4: Manage_radio_session__|__| High Level Function
-__F4x: Management of Radio Session Communication__|__| Uwe Steinke| 4
-__F6: Perform_train_interface_and DMI_interface__|__| High Level Function
-__F6x: Read_train_inputs_and_command_train and DMI_outputs__|__| Bernd Hekele | 2
-__F6x: Filter_train_and_DMI_inputs__|__| Bernd Hekele | 2
-__F6x: Provide_driver_interface__|__| Valerio D´Angelo | 2
