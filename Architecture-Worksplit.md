@@ -15,7 +15,7 @@
 Worksplit according to SRS (§): 
 
  **Number:Name of Architecture Block** | SRS Reference | Partner assigned for refinement | Group 
----------: | ----------------: | --------------------: | ------------------
+|:---------:|:----------------:|:--------------------:|:----:|
 **API and Runtime System**| API, Bitwalker, §7, §8, ...| Bernd Hekele | 2
 **Data Dictionary** | API | Peyman Farhangi, Bernd Hekele | 2
 **Scade Integration** |__| Jakob Gärtner | 2
@@ -38,9 +38,9 @@ Worksplit according to SRS (§):
 **F2x: Perform_FS_OS_supervision_and_related_actions**|__| Veronique Gontier| 1
 **F2x: Manage_emergency_stop_messages**|__| Veronique Gontier | 1
 **F2x: Manage_MA_request_for_entry_into_level_2**|__| Jakob Gärtner | 2
-**F2x: compute_mode **|__| Marielle Petit Doche | 3
-**F2x: compute_level **|__| Marielle Petit Doche | 3
-**F2x: Manage_procedures **|__| Baseliyos Jacob, Jakob Gärtner | 2
+**F2x: compute_mode**|__| Marielle Petit Doche | 3
+**F2x: compute_level**|__| Marielle Petit Doche | 3
+**F2x: Manage_procedures**|__| Baseliyos Jacob, Jakob Gärtner | 2
 **F2x: Display_text_messages_coming_from_trackside**|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: Display_geographical_position **|__| Valerio D´Angelo, Baseliyos Jacob | 2
 **F2x: End_mission**|__| Valerio D´Angelo, Baseliyos Jacob | 2
@@ -53,49 +53,9 @@ Worksplit according to SRS (§):
 **F6x: Read_train_inputs_and_command_train and DMI_outputs**|__| Bernd Hekele | 2
 **F6x: Filter_train_and_DMI_inputs**|__| Bernd Hekele | 2
 **F6x: Provide_driver_interface**|__| Valerio D´Angelo | 2
-
-
-
-
-
-
-
-**F*:** | update SysML representation based on the changes | SQS requested
-**F*:** | change numbering of functional blocks to [Semantic Versioning](http://semver.org/) | Baseliyos Jacob
-**F*:** | consistency of document | Marc Behrens
-**F*: Train Positioning** | | Feedback to architecture coming from upcoming verification closing session in Brunswick 
-
-
-
-All paragraphs written in _italics_ are still to be evaluated for
- - relevance
- - covering
-Once the paragraphs are evaluated, the italics are replaced by normal font
-
-
-
-
-
-
-F* - new functional Block
-
 **F*: Refining Alstom design document** |  | Vincent Nuhaan
 **F*: Link of Architecture In-/Output to API** |  | Bernd Hekele
 **F*:** | update SysML representation based on the changes | SQS requested
 **F*:** | change numbering of functional blocks to [Semantic Versioning](http://semver.org/) | Baseliyos Jacob
 **F*:** | consistency of document | Marc Behrens
 **F*: Train Positioning** | | Feedback to architecture coming from upcoming verification closing session in Brunswick 
-
-
-
-All paragraphs written in _italics_ are still to be evaluated for
- - relevance
- - covering
-Once the paragraphs are evaluated, the italics are replaced by normal font
-
-
-
-
-
-
-F* - new functional Block
