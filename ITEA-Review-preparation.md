@@ -6,7 +6,7 @@ Every WP7 Partner should fill the following list of their contributions within W
 * (Partner) : (Contribution)
 
 ## Potential plugins to show for the live demo
-Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The list later probably has to be prioritized
+Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The following list probably has to be prioritized.
 
 
 * CEA : Papyrus for SysML modeling (used in WP3 to model the OBU System Architecture)
