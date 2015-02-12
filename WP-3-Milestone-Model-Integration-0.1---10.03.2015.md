@@ -1,4 +1,4 @@
-Name of Function/Block | Partner assigned for function | Group | Risc
+Name of Function/Block | Partner assigned for function | Group | Chance
 --------|-------------|-------------|--------------
 Train Supervision | Benjamin Beichler | 1 | 0,8
 Data Management (MRSP, SSP, ..) | Jakob Gärtner | 2 | 0,8
