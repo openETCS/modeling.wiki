@@ -1,4 +1,4 @@
-Name of Function/Block | Partner assigned for Group | Risc
+Name of Function/Block | Partner assigned for function | Group | Risc
 --------|-------------|-------------|--------------
 ADD Document|_| Bernd Hekele, Baseliyos Jacob | 2
 
