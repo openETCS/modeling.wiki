@@ -1,4 +1,4 @@
-Name of Function/Block | SRS Reference | Partner assigned for refinement | Group 
+Name of Function/Block | Partner assigned for Group | Risc
 --------|-------------|-------------|--------------
 ADD Document|_| Bernd Hekele, Baseliyos Jacob | 2
 
