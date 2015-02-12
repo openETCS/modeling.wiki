@@ -1,9 +1,9 @@
 Name of Function/Block | Partner assigned for function | Group | Risc
 --------|-------------|-------------|--------------
-Train Supervision | Veronique Gontier | 1 | 0,8
-
-
-Name of Function/Block | Partner assigned for function | Group | Risc
------- | -------- | ------- | --------
-
-Train Supervision | Veronique Gontier | 1 | 0,8  
+Train Supervision | Benjamin Beichler | 1 | 0,8
+MRSP | Jakob Gärtner | 2 | 0,8
+Reading and sending of track information | Bernd Hekele | 2 | 0,8
+Train position and coordination | Uwe Steinke | 4 | 1
+Level and Mode Management | Marielle Petit | 3 | 0,8
+DMI Controller | Valerio D´Angelo | 2 | 0,5
+Procedure | Baseliyos Jacob | 2 | 0,5
