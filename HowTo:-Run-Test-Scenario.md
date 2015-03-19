@@ -1,3 +1,18 @@
+## Quick Start Checklist
+_If you never ran the test scenario please skip this paragraph!_
+
+- [x] OpenDesk
+- [x] DriverID: 1234
+- [x] Train running number: 4321
+- [x] RTM-status: change to "Registered"
+- [x] Validate train data
+- [x] Validate train running number
+- [x] Click "Start"
+- [x] Accelerate to the speed limit of 120 km/h
+- [x] Brake to the target of 80 km/h at km 2.00
+- [x] Keep 80 km/h until you will get the emergency brake at km 5.00
+
+## Tutorial
 ### Step 1: Running the project
 1. Open the SCADE project in the path `model\Scade\System\OBU_for_ITEA-Review\PositionSimulation\Testbench_Suite` from the modeling repository.
 2. Build the project using the "**Build all**"-button. For demonstration purposes it is recommended to use the profile "**SimulationWithoutDebug**", since the risk of stack overflows is the lowest.
