@@ -19,3 +19,12 @@
 11. Press "**Start**".
 
 The procedure "Start of mission " is now complete.
+
+### Driving on the test track
+
+* If you want to disable automatic braking in case of overspeed or EOA overpassing, click on "**Override SDM**" in the Debug window.
+* You can accelerate and brake the train using the slider "**Traction/Brake**" in the TIU window.
+* The speed limit is 120 km/h at the beginning of the scenario and will change to 80 km/h at km 2.00.
+* After performing SoM, you have a MA for 5 km.
+* On overspeed, you will receive a service brake.
+* If you overpass the EOA, you will receive an emergency brake.
