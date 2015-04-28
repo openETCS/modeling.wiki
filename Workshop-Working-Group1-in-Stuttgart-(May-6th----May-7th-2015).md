@@ -30,6 +30,13 @@ For those of you who would like to travel by car, please let me know a few days 
 
 ### Topics on the agenda:
 * Validation of the Scade model (Speed and distance monitoring)
+* Status of the corelation of the core- and the scade-model
 * How to proceed?
 * Integration of component ProvidePositionReport into the simulation model
+
+Whishlist Thorsten:
+* Overall architecture (esp. the Scade-test-environments) of modeling done in WP3 and how it connects
+* News on what needs to be provided for WP4 in terms of test bench assistance
+* Sidetopic with Bernd, status of the API / brief introduction
+* Status SysML-model and its relevance in the work flow
 
