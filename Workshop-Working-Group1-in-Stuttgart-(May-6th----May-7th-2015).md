@@ -4,7 +4,8 @@
 Christian Stahl (christian.stahl@twt-gmbh.de)
 
 ### When:
-May 6th, 2015 -- May 7th, 2015 from 9am until 6pm
+* May 6th, 2015 -- May 7th, 2015 from 9am until 6pm
+* official start on Wednesday, May 6th: 10:30 am
 
 ### Where:
 The meeting will take place @TWT in Stuttgart Vaihingen, Germany; see https://www.twt-gmbh.de/en/unternehmen/kontakt/stuttgart.html for how to get there. 
