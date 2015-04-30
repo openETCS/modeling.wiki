@@ -40,3 +40,6 @@ Whishlist Thorsten:
 * Sidetopic with Bernd, status of the API / brief introduction
 * Status SysML-model and its relevance in the work flow
 
+Whishlist Véronique
+* Impact of modes on Speed and Distance Monitoring
+* Presentation of Christian G. SDM calculation and modelling
