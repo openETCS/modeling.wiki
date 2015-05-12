@@ -1,0 +1,29 @@
+### Contact:
+Bernd Hekele
+
+### When:
+* May 19th, 2015 -- May 21st, 2015 from 9am until 6pm
+* official start on Tuesday, May 6th: 9:00 am
+openETCS [Google](https://www.google.com/calendar/render#eventpage_6%7Ceid-XzZwMzRjY3E1NjRzNDJjaHA4OTBqYWUxbDZkMWoyY2hsNnQyajhjaGc2MHAzZWNhNDZoMWlxajNmZWhxbjZucWVkdHE2YXNxdjh0aW1zcGJpYzVxNmFwMF8yMDE1MDUxOVQwNzAwMDBaIGFkbWluQG9wZW5ldGNzLm9yZw-0-0-)
+
+### Where:
+The meeting will take place @DB in Munich, Völckerstrasse 5, Germany;
+
+
+* We can use the oprtunity of this meeting to split in small teams for discussing detailed technical ideas
+* If you want to join the meeting for some discussion without having the chance to visit Munich we will provide you with access via goto-meeting.
+
+### Topics on the agenda (Proposal):
+
+* Tuesday Morning Session (Uwe, Alexander): Concept of the RBC simulation model
+* Tuesday Morning Session (Uwe, Peyman): issue #
+* Tuesday After Lunch (Bernd, Stefan): Overview openETCS models
+* Tuesday Afternoon (Stefan, Marielle): Verification Approaches
+
+Topics for Wednesday and Friday:
+
+Bernd Wishlist:
+* Introduction to the openETCS trackatlas, Input and Output on the packet level (Jakob)
+* 
+
+Please, add your proposal.
