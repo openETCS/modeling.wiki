@@ -8,10 +8,10 @@ This description is subject of ongoing work as the process may be changed or ref
 ## Product backlog of the Modeling Team (WP3)
 - The product backlog is implemented via the [issue tracker](https://github.com/openETCS/modeling/issues).
 - The product backlog consists of 
-  - Use Cases, marked with the label "US-Operational Scenarios on Utrecht Amsterdam".
+  - Use Cases, marked with the label ["US-Operational Scenarios on Utrecht Amsterdam"](https://github.com/openETCS/modeling/labels/US-Operational%20Scenarios%20on%20Utrecht%20Amsterdam).
   - Each Use Cases has an unique User Story label identifing this Use Case in the backlog. 
   - (Sub-) User Stories identified as necessary for the implementation of a Use Cases are marked with the user story label,
-  - The actual work at the user stories is broken down in smaller technical tasks. These tasks are organised in the sprint backlog. Use the label sprint backlog for defining a task.
+  - The actual work at the user stories is broken down in smaller technical tasks. These tasks are organised in the sprint backlog. Use the label [sprint backlog](https://github.com/openETCS/modeling/issues?q=is%3Aopen+is%3Aissue+label%3ASprint-Backlog) for defining a task.
   - Remark: We will use specific sprint labels when we better start to organise the work in individual sprints.
 - The sprint backlog consists of _prioritized_ tasks. Priorities are integers in the interval [1...1000], with 1000 representing the highest priority. Note that the absolute value is of minor interest, priorization is only needed to classify backlog items by importance. 
 - Priorities are captured in the title of each task respectively issue. Example: `US-SpeedMonitoring: Dynamic ASave Calculation Prio: 500` represents a user story with priority 500. The reason to capture the priority in the title is to make priority changes traceable, as the text of github issues may be changed without leaving any trace.
