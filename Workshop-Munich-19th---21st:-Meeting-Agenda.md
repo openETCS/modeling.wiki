@@ -24,6 +24,11 @@ Topics for Wednesday and Friday:
 
 Bernd Wishlist:
 * Introduction to the openETCS trackatlas, Input and Output on the packet level (Jakob)
-* 
+* Handling of further data based on packets like National Values, Levels, etc.
+* Train Data - where to get them and who to use
+* Concept for Non-Volatile Store
+* Interfaces DMI - Modes/Level - DMI
+* Dataflow RBC - Modes/Level - RBC
+
 
 Please, add your proposal.
