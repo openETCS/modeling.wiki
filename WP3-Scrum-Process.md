@@ -23,14 +23,14 @@ This description is subject of ongoing work as the process may be changed or ref
 - When setting a user story to "done" a comment is mandatory for documenting the result. 
 - Every project member is eligible to propose user stories.
 - New user stories shall remain in the state (respectively column) `Inbox` until they have been reviewed by the team in a grooming session.
-![Issue tracker screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_issuetracker.png)
+![Issue tracker screenshot](https://github.com/openETCS/modeling/blob/master/figures/Modeling%20Issue%20Tracker.PNG)
 
 
 ## Waffle
 - The backlog can be visualized as a scrum board with help of the free web based tool [waffle](http://waffle.io). The use of waffle is completely optional, as it does not provide any additional information. However, waffle provides a more user friendly and intuitive way to display the information in the backlog. 
 - When using waffle the backlog items of the same category (e.g. `Ready`) should be ordered by priority with the highest priority item on top. Note however that the priorities have to be captured manually in the title of the issue, i.e. user story, to make it traceable and allow to see priorities without using waffle.
 - Note that moving backlog items between columns will automatically assign the corresponding state labels.
-![waffle screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_waffle.png)
+![waffle screenshot](https://github.com/openETCS/modeling/blob/master/figures/waffle.PNG)
 
 ## User stories
 - User stories are implemented as [issues](https://github.com/openETCS/modeling/issues) in the modeling repository
@@ -42,7 +42,7 @@ This description is subject of ongoing work as the process may be changed or ref
   - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags for the sake of traceability and easy navigation.
 
 - To visualize responsibilities a user story should be labeled with appropriate owner label `Owner WP1`,...,`Owner WP7` and  one or more stakeholder labels `Stakeholder WP1`,...,`Stakeholder WP7`. Moreover, the corresponding issue should be assigned to a member of the work package owning the user story.
-![screenshot user story](https://github.com/openETCS/product-backlog/blob/master/figures/user_story.png)
+![screenshot user story](https://github.com/openETCS/modeling/blob/master/figures/UserStory.PNG)
 
 
 ## Scrum meetings
