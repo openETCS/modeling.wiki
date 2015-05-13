@@ -31,6 +31,7 @@ Bernd Wishlist:
 * Dataflow RBC - Modes/Level - RBC
 
 Uwes Wishlist: 
+* Test Environment + Test Track + Balise Channel + Radio Channel + CalculateTrainPositon: Test setup and execution for a train navigating along a track equipped with linked BGs. 
 * RBC Handover Procedure + Position Report Generation: Triggering position report transmission to both RBCs (Christian, Uwe)
 * RBC Handover Procedure + Train data: Triggering train data transmission to accepting RBC (Uwe, ???)
 * RBC Handover Procedure: Handling transition orders as location based data (Jakob, Uwe)
