@@ -30,5 +30,10 @@ Bernd Wishlist:
 * Interfaces DMI - Modes/Level - DMI
 * Dataflow RBC - Modes/Level - RBC
 
+Uwes Wishlist: 
+* RBC Handover Procedure + Position Report Generation: Triggering position report transmission to both RBCs (Christian, Uwe)
+* RBC Handover Procedure + Train data: Triggering train data transmission to accepting RBC (Uwe, ???)
+* RBC Handover Procedure: Handling transition orders as location based data (Jakob, Uwe)
+* RBC Handover Procedure: Buffering radio datagrams from accepting RBC (Bernd, Uwe)
 
 Please, add your proposal.
