@@ -15,7 +15,7 @@ The meeting will take place @DB in Munich, Völckerstrasse 5, Germany;
 
 ### Topics on the agenda (Proposal):
 
-* Tuesday Morning Session (Uwe, Alexander): Concept of the RBC simulation model
+* Tuesday Morning Session (Uwe, Alexander): Concept of the RBC simulation model comprising RBC handover
 * Tuesday Morning Session (Uwe, Peyman): issue #
 * Tuesday After Lunch (Bernd, Stefan): Overview openETCS models
 * Tuesday Afternoon (Stefan, Marielle): Verification Approaches
