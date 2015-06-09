@@ -6,7 +6,7 @@ The existing projects on the openETCS/modeling repository will be updated from J
 
 Please avoid any commit to the modeling-repository from June 12th 18:00 to June 15th 18:00.
 
-After that please use the SCADE suite R16
+After that please use the SCADE suite R16.1
 
 You get the upgrade at online service of Esterel.
 
