@@ -1,14 +1,9 @@
-On Weekly Meeting we agreed to upgrade to the new Version R16.1 of Scade Suite.
+In our weekly meeting we agreed to switch to version R16.1 of Scade Suite.
 
-We plan to switch to the version R16.1 on June 12th.
+We plan to switch to the version R16.1 on June 12th. Thus, the existing projects on the openETCS/modeling repository will be updated in the time from June 12th 18:00 to June 15th 18:00 (UTC+2).
 
-The existing projects on the openETCS/modeling repository will be updated from June 12th 18:00 to June 15th 18:00. (UTC+2)
+**Important: Please do not commit to the modeling-repository during the update**.
 
-Please avoid any commit to the modeling-repository from June 12th 18:00 to June 15th 18:00.
+After the update please use SCADE suite R16.1 only (available at the Esterel website).
 
-After that please use the SCADE suite R16.1
-
-You get the upgrade at online service of Esterel.
-
-
-if you have any further questions, please contact projectoffice@openETCS.org .
+If you have any further questions, please contact projectoffice@openETCS.org .
