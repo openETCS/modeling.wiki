@@ -1,6 +1,6 @@
-Welcome to the modeling wiki!
+# Welcome to the modeling wiki!
 
-**Project Office has completed the transfer to V16.1 (with a view agreed exceptions).  
+Project Office has completed the transfer to V16.1 (with a view agreed exceptions).  
 You now must switch to Scade Version 16.1.  
 
 We recommend you de-install old versions of the tool on your PC.**
@@ -8,8 +8,8 @@ We recommend you de-install old versions of the tool on your PC.**
 Modelling is part of WP3
 ===
 
-Usefull Information:
+# Usefull Information:
 - WP3 Modeling Backlog [Process](https://github.com/openETCS/modeling/wiki/WP3-Scrum-Process)
 
-Upcoming Events:
+# Upcoming Events:
 -
