@@ -1,9 +1,9 @@
 Welcome to the modeling wiki!
 
 **Project Office has completed the transfer to V16.1 (with a view agreed exceptions).  
-You now must switch to Version 16.1.
+You now must switch to Scade Version 16.1.  
 
-We recommend you uninstall old versions of the tool on your PC.**
+We recommend you de-install old versions of the tool on your PC.**
 
 Modelling is part of WP3
 ===
