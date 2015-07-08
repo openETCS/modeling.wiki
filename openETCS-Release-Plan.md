@@ -6,11 +6,14 @@ On a regular basis sprint releases will be provided. Starting July 10th, each Fr
 Sprint Releases are stabizing the development work. Therefore, the following models and all used subcomponents  need to be compile error free and buildable:
 * [EVC Model](https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/openETCS_EVC/openETCS_EVC.etp)
 * [Testbench Integration Model](https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/Testbench_Integration.etp).   
+
 Sprint releases are labeled as Github pre-releases. They are intended to be used as a stable base by V&V.
 
 **Interface changes impacting the EVC model have to be agreed on in the WP3 weekly grooming session or the WP3 weekly scrum.**
 
-Sprint Releases consist of the Scade models, SysML models (if relevant) and refernces to the requirements.
+Sprint Releases consist of all artefacts related to modelling work (e.g., the Scade models, SysML models (if relevant) and references to the requirements.
+
+Sprint Releases in general do not provide generation results like generate C-Code on Github.
 
 ### List of Sprint Releases:
 * [15-07-10]: link
