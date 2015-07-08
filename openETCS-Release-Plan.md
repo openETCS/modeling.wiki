@@ -47,4 +47,4 @@ For each iteration a release is to be made. In case of reasons for corrections, 
 ### [Maintenance Releases](https://github.com/openETCS/modeling/releases/tag/v0.1.01-D3.6.1-First_Maintenance_Release)
 
 # Note:
-The process on how to describer releases is part of the Software Release and Deployment [Plan](https://github.com/openETCS/governance/blob/master/SoftwareReleaseAndDeploymentPlan/openETCS%20Software%20Release%20and%20Deployment%20Plan.pdf). This document is outdated aand urgently needs a revision according to the experiences of openETCS. However, this plan refers to the terminology of the Plan.
+The process on how to describe releases is part of the Software Release and Deployment [Plan](https://github.com/openETCS/governance/blob/master/SoftwareReleaseAndDeploymentPlan/openETCS%20Software%20Release%20and%20Deployment%20Plan.pdf). This document is outdated and urgently needs a revision according to the experiences of openETCS. However, this document refers to the terminology of the Plan.
