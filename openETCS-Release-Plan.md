@@ -10,7 +10,7 @@ For each iteration a release is to be made. In case of reasons for corrections, 
 * Target: First experiences with the process
 * Handover to WP4: #44 , https://github.com/openETCS/validation/issues/237
 
-[Maintenance Releases](https://github.com/openETCS/modeling/releases/tag/v0.1.01-D3.6.1-First_Maintenance_Release)
+## [Maintenance Releases](https://github.com/openETCS/modeling/releases/tag/v0.1.01-D3.6.1-First_Maintenance_Release)
 
 ## [D3.6.2](https://github.com/openETCS/modeling/releases/tag/v0.2-D3.6.2) Third Iteration Pre-Release
 * Release Date: March 23rd 2015
