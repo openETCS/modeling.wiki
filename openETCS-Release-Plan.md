@@ -30,8 +30,12 @@ For each iteration a release is to be made. In case of reasons for corrections, 
 # Sprint Releases
 On a regular basis sprint releases will be provided. Starting July 10th, each Friday such a release will be generated and provided to WP4. Sprint Releases are stabizing the development work. Therefore, the following models and all used subcomponents  need to be compile error free and buildable:
 * [EVC Model](https://github.com/modeling/tree/master/model/Scade/System/OBU_PreIntegrations/openETCS_EVC)
-* [ Testbench Integration Model](https://github.com/stefan-karg/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/openETCS_EVC/openETCS_EVC.etp)(https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/Testbench_Integration.etp). Sprint releases are labeled as Github pre-releases. They are intended to be used as a stable base by V&V.
+* [Testbench Integration Model](https://github.com/stefan-karg/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/openETCS_EVC/openETCS_EVC.etp)(https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/Testbench_Integration.etp). Sprint releases are labeled as Github pre-releases. They are intended to be used as a stable base by V&V.
+
+Sprint Releases consist of the Scade models, SysML models (if relevant) and refernces to the requirements.
 
 ## Sprint Releases:
-### [15-07-10]: link
-
+* [15-07-10]: link
+* Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises, RBC Communication Setup
+* Models touched in the sprint: all (first specific sprint release)
+* Corrected Errors: 
