@@ -8,7 +8,7 @@ On a regular basis sprint releases will be provided. Starting July 10th, each Fr
 
 Sprint Releases consist of the Scade models, SysML models (if relevant) and refernces to the requirements.
 
-## Sprint Releases:
+### List of Sprint Releases:
 * [15-07-10]: link
 * Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises, RBC Communication Setup
 * Models touched in the sprint: all (first specific sprint release)
