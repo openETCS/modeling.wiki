@@ -1,31 +1,5 @@
 created version July 8th 2015
 
-The process on how to describer releases is part of the Software Release and Deployment [Plan](https://github.com/openETCS/governance/blob/master/SoftwareReleaseAndDeploymentPlan/openETCS%20Software%20Release%20and%20Deployment%20Plan.pdf). This document is outdated aand urgently needs a revision according to the experiences of openETCS. However, this plan refers to the terminology of the Plan.
-
-# Iteration Release Plan
-For each iteration a release is to be made. In case of reasons for corrections, also maintenance releases can be agreed on. In the following the openETCS Iteration releases are listed:
-
-## [D3.6.1](https://github.com/openETCS/modeling/releases/tag/v0.1-D3.6.1) First Iteration Release  
-* Release Date: Dec.12th 2014  
-* Target: First experiences with the process
-* Handover to WP4: #44 , https://github.com/openETCS/validation/issues/237
-
-## [Maintenance Releases](https://github.com/openETCS/modeling/releases/tag/v0.1.01-D3.6.1-First_Maintenance_Release)
-
-## [D3.6.2](https://github.com/openETCS/modeling/releases/tag/v0.2-D3.6.2) Third Iteration Pre-Release
-* Release Date: March 23rd 2015
-* Scope: ITEA Review Presentation Model
-* Handover to WP4: 
-
-## D3.6.3: Planned Release 
-* Release Date: July  2015
-* Scope: User Stories 1 - 16 [see also](https://github.com/openETCS/modeling/labels/US-Operational%20Scenarios%20on%20Utrecht%20Amsterdam) , Model for DLR Test to Rail
-* Handover to WP4:
-
-## D3.6.4: Planned Release 
-* Release Date: October 2015 (for discussion)
-* Scope: Full coverage of openETCS WP3 user stories. Demonstration of the openETCS results for the final ITEA review.
-* Handover to WP4:
 
 # Sprint Releases
 On a regular basis sprint releases will be provided. Starting July 10th, each Friday such a release will be generated and provided to WP4. Sprint Releases are stabizing the development work. Therefore, the following models and all used subcomponents  need to be compile error free and buildable:
@@ -39,3 +13,31 @@ Sprint Releases consist of the Scade models, SysML models (if relevant) and refe
 * Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises, RBC Communication Setup
 * Models touched in the sprint: all (first specific sprint release)
 * Corrected Errors: 
+
+# Iteration Release Plan
+For each iteration a release is to be made. In case of reasons for corrections, also maintenance releases can be agreed on. In the following the openETCS Iteration releases are listed (in reverse order):
+
+## D3.6.4: Planned Release 
+* Release Date: October 2015 (for discussion)
+* Scope: Full coverage of openETCS WP3 user stories. Demonstration of the openETCS results for the final ITEA review.
+* Handover to WP4:
+
+## D3.6.3: Planned Release 
+* Release Date: July  2015
+* Scope: User Stories 1 - 16 [see also](https://github.com/openETCS/modeling/labels/US-Operational%20Scenarios%20on%20Utrecht%20Amsterdam) , Model for DLR Test to Rail
+* Handover to WP4:
+
+## [D3.6.2](https://github.com/openETCS/modeling/releases/tag/v0.2-D3.6.2) Third Iteration Pre-Release
+* Release Date: March 23rd 2015
+* Scope: ITEA Review Presentation Model
+* Handover to WP4: 
+
+## [D3.6.1](https://github.com/openETCS/modeling/releases/tag/v0.1-D3.6.1) First Iteration Release  
+* Release Date: Dec.12th 2014  
+* Target: First experiences with the process
+* Handover to WP4: #44 , https://github.com/openETCS/validation/issues/237
+
+### [Maintenance Releases](https://github.com/openETCS/modeling/releases/tag/v0.1.01-D3.6.1-First_Maintenance_Release)
+
+# Note:
+The process on how to describer releases is part of the Software Release and Deployment [Plan](https://github.com/openETCS/governance/blob/master/SoftwareReleaseAndDeploymentPlan/openETCS%20Software%20Release%20and%20Deployment%20Plan.pdf). This document is outdated aand urgently needs a revision according to the experiences of openETCS. However, this plan refers to the terminology of the Plan.
