@@ -8,7 +8,7 @@ Sprint Releases are stabizing the development work. Therefore, the following mod
 * [Testbench Integration Model](https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/Testbench_Integration.etp).   
 Sprint releases are labeled as Github pre-releases. They are intended to be used as a stable base by V&V.
 
-**Interface changes impacting the EVC model have to be agreed on in the EVC weekly grooming session or the weekly scrum.**
+**Interface changes impacting the EVC model have to be agreed on in the WP3 weekly grooming session or the WP3 weekly scrum.**
 
 Sprint Releases consist of the Scade models, SysML models (if relevant) and refernces to the requirements.
 
