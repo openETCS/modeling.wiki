@@ -34,5 +34,5 @@ function is in verification. Code is complete. Changes may happen due to error c
 ### **frozen**: 
 function is frozen. Code changes and interface changes have to be planned in the weekly meetings.
 
-Please, see also D3.2.a "Definition of the openETCS Development Process", 
+Please, refer also [D3.2.a](https://github.com/openETCS/requirements/blob/master/D2.3/D2_3a.pdf) "Definition of the openETCS Development Process", 
 "A Standard-Compliant Process for the EVC Software Development"
