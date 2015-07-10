@@ -9,6 +9,9 @@ Status updates from a more severe state to a lower state (e.g., in verification 
 
 The progress according to the status has to be planned at the beginning of each iteration. This is typically the time to change from a higher to a lower state. Alternatively, the team can agree to plan for changes in a function in an upcoming sprint.
 
+### Correlation if States in the Sprint Backlog and in the Modelling repository
+When implementing some functionality the analysis will be stated based on the description of use cases and user stories. In practice, a change for a user story will impact several software functions. So, the states of user stories and the staes of functions (i.e.., models) are describing different views on the work. You can compare this approach with the traditional matrix of project organisations.
+
 ### **planned**:
 no official code on github. The function is planned to be implemented.
 
