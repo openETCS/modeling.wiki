@@ -16,9 +16,10 @@ Sprint Releases consist of all artefacts related to modelling work (e.g., the Sc
 Sprint Releases in general do not provide generation results like generate C-Code on Github.
 
 ### List of Sprint Releases:
-* [15-07-10]: link
-* Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises, RBC Communication Setup
+* [15-07-10](https://github.com/openETCS/modeling/releases/tag/v0.3.1-D3.6.2SprintRelease)
+* Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises(not tested), RBC Communication Setup (integrated, not tested)
 * Models touched in the sprint: all (first specific sprint release)
+* Restrictions/Missing Models: TrackAtlas
 * Corrected Errors: 
 
 # Iteration Release Plan
