@@ -1,5 +1,6 @@
 Initial draft version 10.7.2015
 
+### How to use
 For deliverables used in production of the openETCS runtime model the state of the deliverables has to be documented in the github readme files for each of the deliverables. States are in use for Scade models and for other deliverables like C-Code. In this document the term function either refers to a Scade project or a C- project.
 
 The function owner (a dedicated person representing the function in the weekly meetings) is responsible for updating the status.
