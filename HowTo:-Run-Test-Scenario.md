@@ -13,10 +13,10 @@ _If you never ran the test scenario please skip this paragraph!_
 
 ## Tutorial
 ### Step 1: Running the project
-1. Open the SCADE project in the path `model\Scade\System\OBU_for_ITEA-Review\PositionSimulation\Testbench_Suite` from the modeling repository.
-2. Build the project using the "**Build all**"-button. For demonstration purposes it is recommended to use the profile "**SimulationWithoutDebug**", since the risk of stack overflows is the lowest.
+1. Open the SCADE project in the path `model\Scade\System\OBU_PreIntegrations\Testbench_Integration\` from the modeling repository.
+2. Build the project using the "**Build all**"-button. For demonstration purposes it is recommended to use the profile "**SimuWithoutDebug**", since the risk of stack overflows is the lowest. Otherwise you can use the profile "SimuIntegration" which includes a selection of debug options.
 3. Click on "**Run**" to start the simulator.
-4. Check the latency value: It must be 200ms in order to get good performance and a realistic acceleration.
+4. Check the latency value: It must be 10ms in order to get good performance and a realistic acceleration. *Important*: If you change this value, make sure, that you acknowledge with the "Enter" key
 5. Click on "**Go**" in the simulator toolbar.
 
 ### Step 2: Performing Start-of-Mission procedure
