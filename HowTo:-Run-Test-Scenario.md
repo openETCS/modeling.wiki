@@ -21,11 +21,11 @@ _If you never ran the test scenario please skip this paragraph!_
 
 ### Step 2: Performing Start-of-Mission procedure
 1. Click "OpenDesk" button. The DMI will be turned on and expects the input of the driver ID.
-2. Enter a driver ID (e.g. 1234) by clicking on the number-buttons
+2. Enter a driver ID (e.g. 1234) by clicking on the number-buttons (you can not use the computers keyboard!)
 3. Acknowledge the driver ID by clicking on the grey area where the driver ID is shown.
 4. Enter a train running number (e.g. 1234) and acknowledge by clicking on the grey area.
-5. The EVC now tries to establish a radio connection to the RBC. It commands the mobiles to register at the base stations. Since the Euroradio modules are not simulated automatically, a manual change of the status is necessary. The connection status of the Euroradio-hardware can be changed in the Debug-panel "RTM". Change the status now from "Not registered" to "**Registered**".
-6. The DMI is now showing the main menu and expects the validation of the train data. Click on "**Train data**"
+5. The DMI is now showing the main menu and expects the selection of the level. Click on "**Level**" and select the level "**ATB**" (the Dutch national system) and acknowledge by clicking on the grey area.
+6. After the selection, the main menu is shown again. The system now expects the validation of train data. Click on the button "**Train data**".
 7. Acknowledge that the train data entry is complete by clicking on the grey field "**Yes**" in the bottom left of the DMI.
 8. Validate the train data by clicking on the grey field "**Yes**" in the upper right of the DMI.
 9. The DMI is showing the main menu again. Click on "**Train running number**".
@@ -36,9 +36,9 @@ The procedure "Start of mission " is now complete.
 
 ### Driving on the test track
 
-* If you want to disable automatic braking in case of overspeed or EOA overpassing, click on "**Override SDM**" in the Debug window.
+* Meanwhile, the complete Amsterdam-Utrecht track is available as a test-track. You will drive from Amsterdam to Utrecht.
+* A description of the balises and radio messages on the track is available here:
+https://github.com/openETCS/modeling/blob/master/model/Scade/System/TracksideDynamicModel/TestTracks/UtrechtAmsterdam_oETCS/TrackDescription.xlsx
 * You can accelerate and brake the train using the slider "**Traction/Brake**" in the TIU window.
-* The speed limit is 120 km/h at the beginning of the scenario and will change to 80 km/h at km 2.00.
-* After performing SoM, you have a MA for 5 km.
-* On overspeed, you will receive a service brake.
-* If you overpass the EOA, you will receive an emergency brake.
+* Currently the Speed and Distance Monitoring module is deactivated. You will see the brake symbol in the DMI but it will not trigger any brake commands.
+* Shortly before passing 1200 m on the track, the radio session will be established after passing BG 353. You will see the indication in the DMI.
