@@ -4,13 +4,12 @@ _If you never ran the test scenario please skip this paragraph!_
 - [x] OpenDesk
 - [x] DriverID: 1234
 - [x] Train running number: 4321
-- [x] RTM-status: change to "Registered"
+- [x] Select level: ATB
 - [x] Validate train data
 - [x] Validate train running number
 - [x] Click "Start"
-- [x] Accelerate to the speed limit of 120 km/h
-- [x] Brake to the target of 80 km/h at km 2.00
-- [x] Keep 80 km/h until you will get the emergency brake at km 5.00
+- [x] Acknowledge Text Message "Entering SN" (Click twice)
+- [x] Accelerate
 
 ## Tutorial
 ### Step 1: Running the project
