@@ -21,16 +21,40 @@ _If you never ran the test scenario please skip this paragraph!_
 
 ### Step 2: Performing Start-of-Mission procedure
 1. Click "OpenDesk" button. The DMI will be turned on and expects the input of the driver ID.
+![](https://raw.githubusercontent.com/openETCS/modeling/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_Start.png)
+
 2. Enter a driver ID (e.g. 1234) by clicking on the number-buttons (you can not use the computers keyboard!)
 3. Acknowledge the driver ID by clicking on the grey area where the driver ID is shown.
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_DriverId.png" width="400px">
+
 4. Enter a train running number (e.g. 1234) and acknowledge by clicking on the grey area.
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_RunningNumber.png" width="400px">
+
 5. The DMI is now showing the main menu and expects the selection of the level. Click on "**Level**" and select the level "**ATB**" (the Dutch national system) and acknowledge by clicking on the grey area.
+
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_LevelMenu.png" width="400px">
+
+<img src="https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_LevelSelection.png" width="400px">
+
 6. After the selection, the main menu is shown again. The system now expects the validation of train data. Click on the button "**Train data**".
+
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_TrainDataMenu.png" width="400px">
+
 7. Acknowledge that the train data entry is complete by clicking on the grey field "**Yes**" in the bottom left of the DMI.
+
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_TrainData1.png" width="400px">
+
 8. Validate the train data by clicking on the grey field "**Yes**" in the upper right of the DMI.
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_TrainData2.png" width="400px">
+
 9. The DMI is showing the main menu again. Click on "**Train running number**".
 10. Check, if the number is the same as the one entered in step 4. Then click on the grey field containing the number to acknowledge the train running number for the second time.
+
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_RevalidateRunningNumber.png" width="400px">
+
 11. Press "**Start**".
+
+<img src="https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/SoM_StartButton.png" width="400px">
 
 The procedure "Start of mission " is now complete.
 
@@ -41,5 +65,8 @@ The procedure "Start of mission " is now complete.
 https://github.com/openETCS/modeling/blob/master/model/Scade/System/TracksideDynamicModel/TestTracks/UtrechtAmsterdam_oETCS/TrackDescription.xlsx
 * You can accelerate and brake the train using the sliders "**Traction**" and "**Brake**" in the TIU window.
 * If you want to use the automatic train operation system (German term: AFB), you can use the left slider "**Target Speed**" to set a speed. The train will automatically accelerate and decelerate to the selected speed. The amount of acceleration and deceleration can be controlled using the "**Traction**" slider, while the AFB is active.
+
+![](https://github.com/openETCS/modeling/raw/master/model/Scade/System/OBU_PreIntegrations/Testbench_Integration/doc/tutorial_images/Driving.png)
+
 * Currently the Speed and Distance Monitoring module is deactivated. You will see the brake symbol in the DMI but it will not trigger any brake commands.
 * Shortly before passing 1200 m on the track, the radio session will be established after passing BG 353. You will see the indication in the DMI.
