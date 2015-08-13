@@ -39,6 +39,7 @@ The procedure "Start of mission " is now complete.
 * Meanwhile, the complete Amsterdam-Utrecht track is available as a test-track. You will drive from Amsterdam to Utrecht.
 * A description of the balises and radio messages on the track is available here:
 https://github.com/openETCS/modeling/blob/master/model/Scade/System/TracksideDynamicModel/TestTracks/UtrechtAmsterdam_oETCS/TrackDescription.xlsx
-* You can accelerate and brake the train using the slider "**Traction/Brake**" in the TIU window.
+* You can accelerate and brake the train using the sliders "**Traction**" and "**Brake**" in the TIU window.
+* If you want to use the automatic train operation system (German term: AFB), you can use the left slider "**Target Speed**" to set a speed. The train will automatically accelerate and decelerate to the selected speed. The amount of acceleration and deceleration can be controlled using the "**Traction**" slider, while the AFB is active.
 * Currently the Speed and Distance Monitoring module is deactivated. You will see the brake symbol in the DMI but it will not trigger any brake commands.
 * Shortly before passing 1200 m on the track, the radio session will be established after passing BG 353. You will see the indication in the DMI.
