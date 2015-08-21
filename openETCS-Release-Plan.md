@@ -17,6 +17,14 @@ Sprint Releases in general do not provide generation results like generate C-Cod
 
 ### List of Sprint Releases: 
 
+* [15-08-21](https://github.com/openETCS/modeling/releases/tag/v0.3.5-D3.6.2SprintRelease): **v0.3.5-D3.6.2SprintRelease**
+* Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises, RBC Communication Setup), train data validation, Level Change to Level 2
+* Models touched in the sprint: InformationFilter, Level Management and corrections in other areas. 
+* Restrictions/Missing Models:  
+ no restrictions. User Stories 7 and 8 are working now.  
+ Train goes into Emergency Brake scenario due to missing profile during NTC.
+* Corrected Errors: see release note
+
 * [15-08-19](https://github.com/openETCS/modeling/releases/tag/v0.3.4-D3.6.2SprintRelease): **v0.3.4-D3.6.2SprintRelease**
 * Scope: EVC Progress on EVC Integration, Start of Mission in Level NTC, Reading Balises, RBC Communication Setup), train data validation
 * Models touched in the sprint: InformationFilter, Level Management and corrections in other areas. 
