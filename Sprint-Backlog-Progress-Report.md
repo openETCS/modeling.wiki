@@ -14,7 +14,7 @@ US 4 - completed
 - Link: [#69](https://github.com/openETCS/modeling/issues/69)
 
 US 5 - completed
--Link: [#244](https://github.com/openETCS/modeling/issues/244)
+- Link: [#244](https://github.com/openETCS/modeling/issues/244)
 
 US 6 - completed
 - Link: [#245](https://github.com/openETCS/modeling/issues/245)
@@ -85,7 +85,7 @@ US 16 - open
 - Track Model to simulate the scenario has been started (Jakob Gärtner).
 - How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
 - RBC Model to simulate the scenario needs to be tested. (Johannes Kastner)
--Mode and Level Management needs to be tested (Marielle Petit Doche)
+- Mode and Level Management needs to be tested (Marielle Petit Doche)
 - DMI Controller and Management needs to be tested (Baseliyos Jacob)
 - Environment model to brake release needs to be tested (Stefan Karg)
 - Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
