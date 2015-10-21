@@ -2,28 +2,28 @@
 Update on the progress on User Stories @ 20.10.2015
 
 US 1 - completed
-Link: #66
+Link: [#66](https://github.com/openETCS/modeling/issues/66)
 
 US 2 - completed
-Link: #67
+Link: [#67](https://github.com/openETCS/modeling/issues/67)
 
 US 3 - completed
-Link: #68
+Link: [#68](https://github.com/openETCS/modeling/issues/68)
 
 US 4 - completed
-Link: #69
+Link: [#69](https://github.com/openETCS/modeling/issues/69)
 
 US 5 - completed
 Link: #244
 
 US 6 - completed
-Link: #245
+Link: [#245](https://github.com/openETCS/modeling/issues/245)
 
 US 7 - completed
-Link: #246
+Link: [#246](https://github.com/openETCS/modeling/issues/246)
 
 US 8 - in progress (to be tested)
-Link: #247
+Link: [#247](https://github.com/openETCS/modeling/issues/247)
 
 Filter is not tested. Work around will be use as long no well tested funktion is provided.
 US 9 - in progress (to be tested)
@@ -31,28 +31,28 @@ Link: [#248](https://github.com/openETCS/modeling/issues/248)
 
 Movement Authority request to be positioned in the right coordinated system. Testing of Movement Authority correction will be tested by@JakobGärtner. Will be done and tested on the 22nd of october.
 US 10 - open
-Link: #249
+Link: [#249](https://github.com/openETCS/modeling/issues/249)
 
 Level Change change from Level 2 to NTC should work and needs to be tested.(Marielle Petit Doche)
 Train will be supervised in ATB mode in the same pattern as in the beginning in Amsterdam. Can be tested (Jakob Gärtner)
 US 11 - open
-Link: #250
+Link: [#250](https://github.com/openETCS/modeling/issues/250)
 Level Change from Level 2 to NTC is implemented and needs to be tested. (Mariellle Petit Doche)
 
 US 12 - open
-Link: #251
+Link: [#251](https://github.com/openETCS/modeling/issues/251)
 
 RBC message to teminate radio session is implemented (Johannes Kastner)
 Termination of Communication is implemented in MoRC (Uwe Steinke)
 US 13 - open
-Link: #70
+Link: [#70](https://github.com/openETCS/modeling/issues/70)
 
 Track Model to simulate the scenario has been started (Jakob Gärtner).
 How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
 RBC Model to simulate the scenario needs to be started. (Johannes Kastner)
 Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
 US 14 - open
-Link: #71
+Link: [#71](https://github.com/openETCS/modeling/issues/71)
 
 Track Model to simulate the scenario has been started (Jakob Gärtner).
 How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
@@ -63,7 +63,7 @@ DMI Controller and Management needs to be tested (Baseliyos Jacob)
 Environment model to brake release needs to be tested (Stefan Karg)
 Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
 US 15 - open
-Link: #72
+Link: [#72](https://github.com/openETCS/modeling/issues/72)
 
 Track Model to simulate the scenario has been started (Jakob Gärtner).
 How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
@@ -73,7 +73,7 @@ DMI Controller and Management needs to be tested (Baseliyos Jacob)
 Environment model to brake release needs to be tested (Stefan Karg)
 Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
 US 16 - open
-Link: #73
+Link: [#73](https://github.com/openETCS/modeling/issues/73)
 
 Track Model to simulate the scenario has been started (Jakob Gärtner).
 How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
