@@ -33,11 +33,12 @@ Movement Authority request to be positioned in the right coordinated system. Tes
 US 10 - open
 Link: [#249](https://github.com/openETCS/modeling/issues/249)
 
-Level Change change from Level 2 to NTC should work and needs to be tested.(Marielle Petit Doche)
-Train will be supervised in ATB mode in the same pattern as in the beginning in Amsterdam. Can be tested (Jakob Gärtner)
+- Level Change change from Level 2 to NTC should work and needs to be tested.(Marielle Petit Doche)
+- Train will be supervised in ATB mode in the same pattern as in the beginning in Amsterdam. Can be tested (Jakob Gärtner)
+
 US 11 - open
 Link: [#250](https://github.com/openETCS/modeling/issues/250)
-Level Change from Level 2 to NTC is implemented and needs to be tested. (Mariellle Petit Doche)
+- Level Change from Level 2 to NTC is implemented and needs to be tested. (Mariellle Petit Doche)
 
 US 12 - open
 Link: [#251](https://github.com/openETCS/modeling/issues/251)
