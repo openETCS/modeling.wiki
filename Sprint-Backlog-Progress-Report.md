@@ -51,13 +51,13 @@ US 12 - open
 US 13 - open
 -Link: [#70](https://github.com/openETCS/modeling/issues/70)
 
--Track Model to simulate the scenario has been started (Jakob Gärtner).
--How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
--RBC Model to simulate the scenario needs to be started. (Johannes Kastner)
--Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
+- Track Model to simulate the scenario has been started (Jakob Gärtner).
+- How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
+- RBC Model to simulate the scenario needs to be started. (Johannes Kastner)
+- Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
 
 US 14 - open
--Link: [#71](https://github.com/openETCS/modeling/issues/71)
+- Link: [#71](https://github.com/openETCS/modeling/issues/71)
 
 - Track Model to simulate the scenario has been started (Jakob Gärtner).
 -How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
