@@ -14,7 +14,7 @@ US 4 - completed
 Link: [#69](https://github.com/openETCS/modeling/issues/69)
 
 US 5 - completed
-Link: #244
+Link: [#244](https://github.com/openETCS/modeling/issues/244)
 
 US 6 - completed
 Link: [#245](https://github.com/openETCS/modeling/issues/245)
