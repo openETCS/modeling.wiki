@@ -24,12 +24,10 @@ US 7 - completed
 
 US 8 - in progress (to be tested)
 - Link: [#247](https://github.com/openETCS/modeling/issues/247)
-
 - Filter is not tested. Work around will be use as long no well tested funktion is provided. 
 
 US 9 - in progress (to be tested)
 - Link: [#248](https://github.com/openETCS/modeling/issues/248)
-
 - Movement Authority request to be positioned in the right coordinated system. Testing of Movement Authority correction will be tested by@JakobGärtner. Will be done and tested on the 22nd of october.
 
 US 10 - open
