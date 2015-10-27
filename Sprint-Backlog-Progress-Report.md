@@ -25,7 +25,6 @@ US 7 - completed (is verified after refoctoring, need to be demonstrated)
 US 8 - in progress (to be tested)
 - Link: [#247](https://github.com/openETCS/modeling/issues/247)
 - Filter is not tested. Work around will be use as long no well tested funktion is provided. 
-- DMI need to be corrected after wrongly pushed.
 
 US 9 - in progress (to be tested)
 - Link: [#248](https://github.com/openETCS/modeling/issues/248)
