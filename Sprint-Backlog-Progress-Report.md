@@ -29,7 +29,7 @@ US 8 - in progress (to be tested)
 
 US 9 - in progress (to be tested)
 - Link: [#248](https://github.com/openETCS/modeling/issues/248)
-- Movement Authority request to be positioned in the right coordinated system. Testing of Movement Authority correction will be tested by@JakobGärtner. Work in progress for implementing and test on the 22nd of october. BJ: DMI planning area to be tested today. PF: DMI interacing ready for test; BJ: Speed supervision ready for test.
+- Movement Authority request to be positioned in the right coordinated system. Testing of Movement Authority correction will be tested by @JakobGärtner. Work in progress for implementing and test on the 22nd of october. BJ: DMI planning area to be tested today. PF: DMI interacing ready for test; BJ: Speed supervision ready for test.
 
 US 10 - open
 - Link: [#249](https://github.com/openETCS/modeling/issues/249)
