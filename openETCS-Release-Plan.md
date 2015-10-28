@@ -16,6 +16,27 @@ Sprint Releases consist of all artefacts related to modelling work (e.g., the Sc
 Sprint Releases in general do not provide generation results like generate C-Code on Github.
 
 ### List of Sprint Releases: 
+
+* [15-10-28](https://github.com/openETCS/modeling/releases/tag/v0.3.9.1-D3.6.2SprintRelease): **v0.3.9.1-D3.6.2SprintRelease_Maintenance**
+* Scope: See Release Note.
+* Models touched in the sprint: Level Management, DMI-Output and corrections in other areas. 
+* Restrictions/Missing Models:  
+ no restrictions. User Stories 7 and 8 are working now.  
+* Corrected Errors: see release note
+
+* [15-10-24](https://github.com/openETCS/modeling/releases/tag/v0.3.9-D3.6.2SprintRelease): **v0.3.9-D3.6.2SprintRelease**
+* Scope: See Release Note
+* Restrictions/Missing Models:  
+ no restrictions. User Stories 7 and 8 are working now.  
+* Corrected Errors: see release note
+
+* [15-10-17](https://github.com/openETCS/modeling/releases/tag/v0.3.8-D3.6.2SprintRelease): **v0.3.8-D3.6.2SprintRelease**
+* Scope: Corrections in Mode and Level. Prerequisit for upcoming interface changes. 
+* Models touched in the sprint: Level Management, DMI-Output and corrections in other areas. 
+* Restrictions/Missing Models:  
+ no restrictions. User Stories 7 and 8 are working now.  
+* Corrected Errors: see release note
+
 * [15-10-10](https://github.com/openETCS/modeling/releases/tag/v0.3.7-D3.6.2SprintRelease): **v0.3.7-D3.6.2SprintRelease**
 * Scope: Corrections in Mode and Level. Prerequisit for upcoming interface changes. 
 * Models touched in the sprint: Level Management, DMI-Output and corrections in other areas. 
