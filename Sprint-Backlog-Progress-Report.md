@@ -34,6 +34,7 @@ US 9 - in progress (to be tested)
 - Movement Authority request to be positioned in the right coordinated system. Testing of Movement Authority correction will be tested by @JakobGärtner. Work in progress for implementing and test on the 22nd of october. BJ: DMI planning area to be tested today. PF: DMI interacing ready for test; BJ: Speed supervision ready for test.
 - Tested @27.10.2015: US 9 works correct. Behaviour of the MA handover (timing) needs be be checked.
 - Gradient profiles has been fixed and needs be tested.  
+
 @02.11.2015
 - @02.11.15 Status in maintenance: Gradient Profile, Flags on DMI and Planning needs to be fixed (Jakob Gärtner)
 - @02.11.15 Indication Marker for TSR Modus needs to be implemented (Shuangjiao Cao)
@@ -45,15 +46,24 @@ US 10 - open
 - Level Change change from Level 2 to NTC should work and needs to be tested.(Marielle Petit Doche)
 - Train will be supervised in ATB mode in the same pattern as in the beginning in Amsterdam. Can be tested (Jakob Gärtner)
 
+@02.11.2015
+- Ack is mission on the level change procedure Level 2 to NTC (Bernd Hekele)
+- Emergency brake immadiately after Level transition (Bernd Hekele)
+
 US 11 - open
 - Link: [#250](https://github.com/openETCS/modeling/issues/250)
 
 - Level Change from Level 2 to NTC is implemented and needs to be tested. (Bernd Hekele)
+- Reaction of RBC on pos. report with level NTC to terminate communication session must be implemented (Rainer Lampatzer)
 
 US 12 - open
 - Link: [#251](https://github.com/openETCS/modeling/issues/251)
 - RBC message to teminate radio session is implemented (Johannes Kastner)
 - Termination of Communication is implemented in MoRC (Uwe Steinke)
+
+@02.11.2015
+- Implement Standby supervision in DMI Controller (Baseliyos Jacob)
+- Test of Mode Change to SB in Mode and Level Management (Bernd Hekele)
 
 US 13 - open
 - Link: [#70](https://github.com/openETCS/modeling/issues/70)
