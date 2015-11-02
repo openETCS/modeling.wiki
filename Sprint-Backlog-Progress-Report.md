@@ -73,18 +73,29 @@ US 13 - open
 - RBC Model to simulate the scenario needs to be started. (Johannes Kastner)
 - Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
 
+@02.11.2015:
+- Track Model for US 13 will be delivered by LEA (Jakob Gärtner)
+- RBC Model needs to be tested (Rainer Lampatzer)
+- Braking Curve Model needs to be tested (Thorsten Schulz)
+
 US 14 - open
 - Link: [#71](https://github.com/openETCS/modeling/issues/71)
+
 - Track Model to simulate the scenario has been started (Jakob Gärtner).
 - How to bring the Onboard Unit in the right status needs to be clarified (Jakob Gärtner)
 - DLR will deliver implementation of the User Story (Marc Behrens)
-- RBC Model to simulate the scenario needs to be started. (Johannes Kastner)
-- Mode and Level Management needs to be tested (Marielle Petit Doche)
+- RBC Model to simulate the scenario needs to be started. (Rainer Lampatzer)
+- Mode and Level Management needs to be tested (Bernd Hekele)
 - DMI Controller and Management needs to be tested (Baseliyos Jacob)
 - Environment model to brake release needs to be tested (Stefan Karg)
 - Braking Curve Model needs to be tested according to the US (Thorsten Schulz)
 - MB: test model work in progress with RT-tester (@Mairamou to be contacted)
-- RL: "Change of
+
+@02.11.2015:
+- Track Model is in process (Jakob Gärtner)
+- RBC Model needs to be tested (Rainer Lampatzer)
+- Mode and Level Management needs to be tested (Bernd Hekele)
+- Braking Curve Model needs to be tested (Thorsten Schulz)
 
 US 15 - open
 - Link: [#72](https://github.com/openETCS/modeling/issues/72)
