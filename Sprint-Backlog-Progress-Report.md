@@ -22,17 +22,23 @@ US 6 - completed
 US 7 - completed (is verified after refoctoring, need to be demonstrated)
 - Link: [#246](https://github.com/openETCS/modeling/issues/246)
 
-US 8 - in progress (to be tested)
+US 8 - in progress (in regression)
 - Link: [#247](https://github.com/openETCS/modeling/issues/247)
 - Filter is not tested. Work around will be use as long no well tested funktion is provided. 
 - Issue [854](https://github.com/openETCS/modeling/issues/854) needs to be fixed
 - Tested @27.10.2015: US 8 inkl. Transition NTC to Level 2 works correct. NTC Speed needs to be changed from 140 to 40.
+- can be changed to regression @02.11.2015.
 
 US 9 - in progress (to be tested)
 - Link: [#248](https://github.com/openETCS/modeling/issues/248)
 - Movement Authority request to be positioned in the right coordinated system. Testing of Movement Authority correction will be tested by @JakobGärtner. Work in progress for implementing and test on the 22nd of october. BJ: DMI planning area to be tested today. PF: DMI interacing ready for test; BJ: Speed supervision ready for test.
 - Tested @27.10.2015: US 9 works correct. Behaviour of the MA handover (timing) needs be be checked.
 - Gradient profiles has been fixed and needs be tested.  
+@02.11.2015
+- @02.11.15 Status in maintenance: Gradient Profile, Flags on DMI and Planning needs to be fixed (Jakob Gärtner)
+- @02.11.15 Indication Marker for TSR Modus needs to be implemented (Shuangjiao Cao)
+- @02.11.15 TSR must be integrated into the EVC Model (Jakob Gärtner and Bernd Hekele)
+- @02.11.15 Message 15 error needs to be corrected (Johannes Kastner)
 
 US 10 - open
 - Link: [#249](https://github.com/openETCS/modeling/issues/249)
