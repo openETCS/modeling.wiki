@@ -50,7 +50,7 @@ US 10 - open
 
 @02.11.2015
 - Ack is mission on the level change procedure Level 2 to NTC (Bernd Hekele)
-- Emergency brake immadiately after Level transition (Bernd Hekele)
+- Emergency brake immadiately after Level transition (Bernd Hekele)[#874](https://github.com/openETCS/modeling/issues/874)
 
 US 11 - open
 - Link: [#250](https://github.com/openETCS/modeling/issues/250)
