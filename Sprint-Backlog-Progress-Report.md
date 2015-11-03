@@ -40,7 +40,7 @@ US 9 - in progress (to be tested)
 - @02.11.15 Indication Marker for TSR Modus needs to be implemented (Shuangjiao Cao)[#868](https://github.com/openETCS/modeling/issues/868)
 - @02.11.15 TSR must be integrated into the EVC Model (Jakob Gärtner and Bernd Hekele)[#868](https://github.com/openETCS/modeling/issues/868)
 - @02.11.15 Message 15 error needs to be corrected (Johannes Kastner)
-- @02.11.15 Incorrect behaviour of gradient profile (Jakob Gärtner) [#886](https://github.com/openETCS/modeling/issues/886)
+- @02.11.15 Incorrect behaviour of gradient profile @20000 (Jakob Gärtner) [#886](https://github.com/openETCS/modeling/issues/886)
 - @02.11.15 Irregular behviour of Speed Supervision (Thorsten Schulz) [#885](https://github.com/openETCS/modeling/issues/885)
 
 US 10 - open
