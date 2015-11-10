@@ -16,4 +16,4 @@ Modelling is part of WP3
 
 # Upcoming Events:
 - [openETCS Review Preparation and Exploitation Workshop](https://github.com/openETCS/management/wiki/Review-preparation-and-exploitation-workshop)
-- [WP3-Agenda on this workshop]
+- [WP3-Agenda on this workshop](https://github.com/openETCS/modeling/wiki/WP3-Part-of--Review-Preparation-and-Explotation-Workshop-Agenda)
