@@ -7,6 +7,7 @@
 * From Railways (NS Operational Rule and TrackLayout) to the Implementation (Jakob, Mairamou, LEA)
 * SRS to Scade Model (Modes und Level, Marielle, Systerel)
 * Reflection on Modelling (Uwe, Siemens)
-* WP3 Model on different hw platforms / demonstrators (Thorsten, U-RO)
+* Demonstrator How-To (Johannes, ICS)
 * WP3-Demonstration Presentation of the Model (Bernd, DB)
+* WP3 Model on different hw platforms / demonstrators (Thorsten, U-RO)
 
