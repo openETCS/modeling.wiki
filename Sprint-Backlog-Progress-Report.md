@@ -62,6 +62,7 @@ US 12 - open
 - Link: [#251](https://github.com/openETCS/modeling/issues/251)
 - RBC message to teminate radio session is implemented (Johannes Kastner)
 - Termination of Communication is implemented in MoRC (Uwe Steinke)
+- Termination of Radio Connection tested.
 
 @02.11.2015
 - Implement Standby supervision in DMI Controller (Baseliyos Jacob)
