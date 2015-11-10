@@ -3,7 +3,10 @@
 | ---- | ---- |
 | 14:30 | **Coffee break**|
 | 14:45 | **WP3: presentation of results, demonstrators, open discussion**<br> _Fausto Cochetti (Alstom), Bernd Hekele (DB)_|
-* WP3 Introduction
-* From Railways (NS Operational Rule and TrackLayout) to the Implementation
-* SRS to Scade Model
-* Presentation of the Model
+* WP3 Introduction (Fausto, Alstom)
+* From Railways (NS Operational Rule and TrackLayout) to the Implementation (Jakob, Mairamou, LEA)
+* SRS to Scade Model (Modes und Level, Marielle, Systerel)
+* Reflection on Modelling (Uwe, Siemens)
+* WP3 Model on different hw platforms / demonstrators (Thorsten, U-RO)
+* WP3-Demonstration Presentation of the Model (Bernd, DB)
+
