@@ -15,4 +15,5 @@ Modelling is part of WP3
 - [Howto run the test scenario](https://github.com/openETCS/modeling/wiki/HowTo:-Run-Test-Scenario)
 
 # Upcoming Events:
--
+- [openETCS Review Preparation and Exploitation Workshop](https://github.com/openETCS/management/wiki/Review-preparation-and-exploitation-workshop)
+- [WP3-Agenda on this workshop]
