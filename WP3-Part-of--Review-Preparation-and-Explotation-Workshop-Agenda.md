@@ -2,7 +2,7 @@
 | time | session and chairman |
 | ---- | ---- |
 | 14:30 | **Coffee break**|
-| 14:45 - 15:00 | **WP3: presentation of results, demonstrators, open discussion**<br> _Fausto Cochetti (Alstom), Bernd Hekele (DB)_|
+| 14:45 - 16:30 | **WP3: presentation of results, demonstrators, open discussion**<br> _Fausto Cochetti (Alstom), Bernd Hekele (DB)_|
 | 14:45 - 15:00 | WP3 Introduction (Fausto, Alstom) |
 | 15:00 - 15:15 |From Railways (NS Operational Rule and TrackLayout) to the Implementation (Jakob, Mairamou, LEA) |
 | 15:15 - 15:30 |SRS to Scade Model (Modes und Level, Marielle, Systerel)|
