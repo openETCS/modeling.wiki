@@ -15,5 +15,5 @@
 
 ### 2) D3.7 "System architecture model with physical allocation" needs to be completed
   - Alstom is in charge of this deliverable.
-  - The current documentation of the SDM model by Alstom can not be used for this since it is not consistent with the overall architecture of the WP3 OBU model.
+  - The current documentation of the SDM model by Alstom needs to be revised in order to be consistent with the overall architecture of the WP3 OBU model.
   - **Fausto Cochetti will take action on this and come up with a proposal for the deliverable by Friday, November 20th in the weekly GoToMeeting. The completed deliverable shall be provided by Alstom no later than November 27th.**
