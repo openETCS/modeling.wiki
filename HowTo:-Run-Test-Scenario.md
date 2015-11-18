@@ -12,9 +12,18 @@ _If you never ran the test scenario please skip this paragraph!_
 - [x] Accelerate
 
 ## Tutorial
-### Step 1: Running the project
+### Step 1: Running the simulation
+#### Possibility 1: Running the EVC in SCADE, DMI and control panel external:
+1. Start the debug panel using the batch file located in the modeling-repository under 'test\EnvSim\tools\simctrl.bat'.
+2. Start the DMI executable located in 'model\Scade\System\OBU_PreIntegrations\Testbench_Integration\TCP_DMI_Standalone'
+3. Open the SCADE project in the path `model\Scade\System\OBU_PreIntegrations\Testbench_Integration\` from the modeling repository.
+4. Select the profile "Simulation_EnvSim" in the KCG profile selector.
+5. Select the node ROOT_Simulation in the package "Testbench_EnvSim" and click on run. If the code has to be generated and built, SCADE will do this.
+5. Check the latency value: It must be 10ms in order to get good performance and a realistic acceleration. *Important*: If you change this value, make sure, that you acknowledge with the "Enter" key
+6. Click on "**Go**" in the simulator toolbar.
+#### Possibility 2: Running the project completely in SCADE:
 1. Open the SCADE project in the path `model\Scade\System\OBU_PreIntegrations\Testbench_Integration\` from the modeling repository.
-2. Build the project using the "**Build all**"-button. For demonstration purposes it is recommended to use the profile "**SimuWithoutDebug**", since the risk of stack overflows is the lowest. Otherwise you can use the profile "SimuIntegration" which includes a selection of debug options.
+2. Build the project using the "**Build all**"-button. For demonstration purposes it is recommended to use the profile "**SimuWithoutDebug**", since the risk of stack overflows is the lowest. Otherwise you have to use the profile "SimuIntegration" which includes a selection of debug options.
 3. Click on "**Run**" to start the simulator.
 4. Check the latency value: It must be 10ms in order to get good performance and a realistic acceleration. *Important*: If you change this value, make sure, that you acknowledge with the "Enter" key
 5. Click on "**Go**" in the simulator toolbar.
