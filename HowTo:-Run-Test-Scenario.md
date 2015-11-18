@@ -21,6 +21,7 @@ _If you never ran the test scenario please skip this paragraph!_
 5. Select the node ROOT_Simulation in the package "Testbench_EnvSim" and click on run. If the code has to be generated and built, SCADE will do this.
 5. Check the latency value: It must be 10ms in order to get good performance and a realistic acceleration. *Important*: If you change this value, make sure, that you acknowledge with the "Enter" key
 6. Click on "**Go**" in the simulator toolbar.
+
 #### Possibility 2: Running the project completely in SCADE:
 1. Open the SCADE project in the path `model\Scade\System\OBU_PreIntegrations\Testbench_Integration\` from the modeling repository.
 2. Build the project using the "**Build all**"-button. For demonstration purposes it is recommended to use the profile "**SimuWithoutDebug**", since the risk of stack overflows is the lowest. Otherwise you have to use the profile "SimuIntegration" which includes a selection of debug options.
