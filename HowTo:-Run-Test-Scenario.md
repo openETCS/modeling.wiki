@@ -8,7 +8,7 @@ _If you never ran the test scenario please skip this paragraph!_
 - [x] Validate train data
 - [x] Validate train running number
 - [x] Click "Start"
-- [x] Acknowledge Text Message "Entering SN" (Click twice)
+- [x] Acknowledge Text Message "Entering SN"
 - [x] Accelerate
 
 ## Tutorial
