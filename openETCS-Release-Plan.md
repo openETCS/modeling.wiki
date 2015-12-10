@@ -17,7 +17,7 @@ Sprint Releases in general do not provide generation results like generate C-Cod
 
 ### List of Sprint Releases: 
 
-* [15-10-28](https://github.com/openETCS/modeling/releases/tag/v0.3.9.1-D3.6.2SprintRelease): **v0.3.9.1-D3.6.2SprintRelease_Maintenance**
+* [15-12-10](https://github.com/openETCS/modeling/releases/tag/v0.4.2.1-D3.6.4SprintRelease): **v0.4.2.1-D3.6.2SprintRelease**
 * Scope: See Release Note.
 * Models touched in the sprint: Level Management, DMI-Output and corrections in other areas. 
 * Restrictions/Missing Models:  
@@ -86,14 +86,14 @@ Sprint Releases in general do not provide generation results like generate C-Cod
 # Iteration Release Plan
 For each iteration a release is to be made. In case of reasons for corrections, also maintenance releases can be agreed on. In the following the openETCS Iteration releases are listed (in reverse order):
 
-## D3.6.4: Planned Release 
-* Release Date: October 2015 (for discussion)
+## D3.6.4: (https://github.com/openETCS/modeling/releases/tag/v0.4-D3.6.4) 
+* Release Date: December 2015 
 * Scope: Full coverage of openETCS WP3 user stories. Demonstration of the openETCS results for the final ITEA review.
 * Handover to WP4:
 
-## D3.6.3: Planned Release 
-* Release Date: July  2015
-* Scope: User Stories 1 - 16 [see also](https://github.com/openETCS/modeling/labels/US-Operational%20Scenarios%20on%20Utrecht%20Amsterdam) , Model for DLR Test to Rail
+## D3.6.3: (https://github.com/openETCS/modeling/releases/tag/v0.3-D3.6.3) 
+* Release Date: November 2015 (planned July)
+* Scope: User Stories 1 - 12 [see also](https://github.com/openETCS/modeling/labels/US-Operational%20Scenarios%20on%20Utrecht%20Amsterdam) , Model for DLR Test to Rail
 * Handover to WP4:
 
 ## [D3.6.2](https://github.com/openETCS/modeling/releases/tag/v0.2-D3.6.2) Third Iteration Pre-Release
